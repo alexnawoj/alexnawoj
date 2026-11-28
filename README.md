@@ -1,12 +1,11 @@
 <h3>Hi there! 👋</h3>
-<p>My name is Aleksander. I'm undergrad computer science student based in Poland, focused on full-stack development.</p>
+<p>My name is Alex. I'm undergrad computer science student based in Poland, focused on full-stack development.</p>
 
-<a href="https://alexnawoj.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/anawoj/">Linkedin</a> · <a href="mailto:alex.nawoj@protonmail.com">Email me</a>
+<a href="https://alexnawoj.github.io/">Portfolio</a> · <a href="https://www.linkedin.com/in/alexnawoj/">Linkedin</a> · <a href="mailto:alex.nawoj@tutamail.com">Email me</a>
 
 ### About me
 
-  &nbsp; 🔭 &nbsp; Currently building **image segmentation app** powered by neural networks\
-  &nbsp; 🌱 &nbsp; Currently learning **Unity and game development**\
+  &nbsp; 🔭 &nbsp; Currently building a **RPG Game** in Unity\
   &nbsp; 🧪 &nbsp; Experimenting with **Angular**\
   &nbsp; 🛠️ &nbsp; Currently improving my understanding of software architecture, testing and clean code\
   &nbsp; 🐧 &nbsp; Ask me anything about **Linux**\
